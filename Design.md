@@ -1,1 +1,1 @@
-# Design: Coveo Backend Coding Challenge
+# Coveo Backend Coding Challenge : Design
